@@ -50,7 +50,7 @@
     "react-dom": "^19.0.0"
   },
   "dependencies": {
-    "@fontsource-variable/recursive": "5.3.0"
+    "@fontsource-variable/recursive": "5.3.1"
   },
   "devDependencies": {
     "@storybook/addon-docs": "^10.6.0",
